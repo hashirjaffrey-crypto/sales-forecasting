@@ -1,0 +1,4 @@
+model,mae,rmse
+Seasonal naive (same month last year),1949.83,2047.26
+Random Forest,1558.88,1792.49
+Gradient Boosting,1255.15,1605.76
